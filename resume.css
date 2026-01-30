@@ -1,0 +1,112 @@
+:root {
+  --gold: #d4af37;
+  --black: #0f0f0f;
+  --white: #ffffff;
+  --gray: #cfcfcf;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: var(--black);
+  color: var(--white);
+  line-height: 1.6;
+}
+
+.resume {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: #121212;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  gap: 30px;
+  padding: 40px;
+  border-bottom: 1px solid var(--gold);
+}
+
+.profile img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 3px solid var(--gold);
+  object-fit: cover;
+}
+
+.intro h1 {
+  color: var(--gold);
+  font-size: 2.2rem;
+}
+
+.intro h2 {
+  font-weight: 400;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.intro span {
+  color: var(--gold);
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+  padding: 40px;
+}
+
+h3 {
+  color: var(--gold);
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 5px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+.title {
+  font-weight: 600;
+}
+
+.company {
+  color: var(--gray);
+  margin-bottom: 10px;
+}
+
+.muted {
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+ul {
+  margin-left: 20px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+}
+
+.skills li {
+  border: 1px solid var(--gold);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+.project {
+  margin-bottom: 15px;
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvel Studio | Branding, UI/UX & Web Design</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    
+    <header>
+        <div class="hero-title">Marvel Studio</div>
+        <div class="hero-animated" id="animatedTagline"></div>
+    </header>
+
+    <section>
+        <div class="section-title">About Us</div>
+        <div class="about-text">
+            Marvel Studio is a creative agency passionate about transforming brands through stunning design and seamless digital experiences. Our team blends strategy, creativity, and technology to deliver branding, UI/UX, and web solutions that captivate and convert.
+        </div>
+    </section>
+
+    <section>
+        <div class="section-title">Our Services</div>
+        <div class="services">
+            <div class="service-card">
+                <div class="service-title">Branding</div>
+                <div class="service-desc">Crafting memorable brand identities that stand out and connect with your audience.</div>
+            </div>
+            <div class="service-card">
+                <div class="service-title">UI/UX Design</div>
+                <div class="service-desc">Designing intuitive and engaging interfaces for web and mobile platforms.</div>
+            </div>
+            <div class="service-card">
+                <div class="service-title">Web Design</div>
+                <div class="service-desc">Building responsive, visually stunning websites that drive results.</div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-title">Contact Us</div>
+        <form class="contact-form" autocomplete="off"  
+      action="https://formspree.io/f/mqagrabj"
+       method="POST"
+>
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <div id="formMessage" style="text-align:center;margin-top:16px;color:var(--accent);"></div>
+    </section>
+
+    <button id="backToTop" title="Back to Top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
